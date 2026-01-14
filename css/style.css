@@ -1,0 +1,51 @@
+
+body {
+    background-color: #dedede;
+}
+
+h1 {
+    text-align: center;
+    font-family:Arial, sans-serif;
+    font-size: 32px;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+    font-family:Arial, sans-serif;
+}
+
+p {
+    font-size: 25px;
+    font-family:Arial, sans-serif;
+    text-align:center;
+}
+
+img{
+    display:block;
+    width:100%;
+}
+
+div img{
+    width:400px;
+    height:400px;
+    max-height:30vh;
+    margin:auto;
+}
+
+div{
+    display: inline-block;
+    margin: 5px;
+    padding: 2px;
+}
+
+@media screen and (min-width:772px){
+    div img{
+        width:45vw;
+    }
+}
+@media screen and (min-width:998px){
+    div img{
+        width:30vw;
+    }
+}
